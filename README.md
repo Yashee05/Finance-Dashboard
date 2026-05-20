@@ -115,6 +115,6 @@ Give it a ⭐ on GitHub
 ### 📩 Contact
 
 If you'd like to connect or collaborate, feel free to reach out:
-  📧 yashichaudhary035@gmail.com
+  📧 chaudharyyashi2505@gmail.com
 
 
